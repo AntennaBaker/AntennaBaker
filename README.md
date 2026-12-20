@@ -1,16 +1,21 @@
-## Hi there 👋
+# Greetings, I'm AntennaBaker
 
-<!--
-**AntennaBaker/AntennaBaker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer. There is always a bug.
 
-Here are some ideas to get you started:
+- Go & Docker
+- PHP
+- C & Linux
+- Dart
+- Swift
+- HTML & CSS
+- English & Estonian speaker
+- 🔭 Currently building a browser extension
+- 🌱 Learning Indonesian and Russian
+- 💬 Ask me about type systems
+- APIs
+- side projects
+- 🧪 Exploring self-hosting
+- 📚 Learning Perl and Bash
+- 🔨 Building a notes app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Have a good one!_
